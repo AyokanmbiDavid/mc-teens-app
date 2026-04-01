@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@import "flowbite/src/themes/default";
+@plugin "flowbite/plugin";
+@source "../node_modules/flowbite";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  user-select: none;
+  font-family: 'Comfortaa';
+ }
+
+@font-face {
+  font-family: 'Comfortaa';
+  src: url("Comfortaa-VariableFont_wght.ttf") format('truetype');
+	font-weight: normal;
+	font-style: normal;
+}
+
+.overflow-y-auto::-webkit-scrollbar{
+  display: none;
+}
+.overflow-x-auto::-webkit-scrollbar{
+  display: none;
+}
+
+ input:focus {
+  outline: none ;
+}
+
+.bg-grid{
+  background-image: linear-gradient(to right, rgba(17, 17, 17, 0.05) 1px, transparent 0.1px), linear-gradient(to bottom, rgba(17, 17, 17, 0.05) 1px, transparent 0.1px);
+  background-size: 50px 50px;
+}
+
+.bg-pic{
+  background-color: rgb(167, 167, 253);
+  background-image: linear-gradient(to right, rgb(132, 132, 247) 1px, transparent 0.1px), linear-gradient(to bottom, rgb(132, 132, 247)  1px, transparent 0.1px);
+  background-size: 50px 50px;
+}
+
+@custom-variant dark (&:where(.dark, .dark *))
+
+
