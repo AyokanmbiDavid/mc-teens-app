@@ -21,7 +21,8 @@ const Accountpage = () => {
         <Sidebar/>
         <div className="w-full h-[570px] max-md:w-full max-w-3xl mx-auto mt-17 p-2 max-md:mb-15">
           {/* profile pic and some others */}
-          <div className="flex w-full justify-between md:justify-center gap-4 items-center border border-slate-200 bg-white p-2">
+         <div className="flex max-md:flex-col">
+           <div className="flex w-full gap-4 items-start p-2">
               {/* pic letter */}
               <h1 className='text-5xl p-4 px-6 ml-4 bg-blue-100 rounded-full'>J</h1>
 
@@ -44,40 +45,56 @@ const Accountpage = () => {
               </div>
           </div>
 
-          <div className="flex w-full gap-3 justify-between">
+          <div className="flex lg:flex-col w-full gap-3 justify-between">
             {/* logout or change account */}
           <button 
           onClick={() => logout()}
-          className="mt-4 w-full flex justify-center gap-3 items-center p-3 py-4 bg-red-100 border border-red-200 cursor-pointer text-red-700">
-            logout <User size={18} className='text-red-500'/>
+          className="mt-4 w-full flex gap-3 text-sm items-center justify-between cursor-pointer text-white">
+            <span className="p-2 w-full rounded-full text-center bg-red-500 text-white">
+              Logout
+            </span>
+             <span className="bg-red-500 p-2 rounded-full">
+              <User size={18} className=' text-white'/>
+             </span>
           </button>
 
           {/* update info */}
           {/* logout or change account */}
           <button 
-          className="mt-4 w-full flex justify-center gap-3 items-center p-3 py-4 border border-blue-200 cursor-pointer text-blue-700">
-             Update Info.. <UserPen size={18}/>
+          className="mt-4 w-full flex justify-between gap-3 text-sm items-center cursor-pointer ">
+             <span className="p-2 w-full text-blue-700 border border-blue-300 rounded-full text-center ">
+              Update Pro..
+            </span>
+             <span className="bg-blue-500 p-2 text-white rounded-full">
+              <UserPen size={18}/>
+             </span>
+             
           </button>
           </div>
+         </div>
 
           {/* users to follow */}
-        <div className="mt-4">
-          <h1 className="text-xl">
-            You might know
+        <div className="mt-10">
+          <h1 className="text-xl pl-3 font-semibold">
+            You should Know
           </h1>
 
           {/* users card flow */}
-          <div className="mt-3 p-3 bg-white w-full border border-slate-200 flex overflow-x-auto gap-3">
+          <div className=" p-3 w-full flex overflow-x-auto gap-3">
               {followusers.map((u,i) => (
                 <>
-                  <div className="p-3 border border-gray-200 shrink-0 w-[150px] text-center flex flex-col justify-center items-center" key={i}>
+                  <div className="p-3 shrink-0 w-[150px] text-center flex flex-col justify-center items-center" key={i}>
                       <h1 className="flex justify-center items-center text-2xl font-semibold w-[80px] h-[80px] rounded-full bg-green-100">
                         {u.charAt(0)}
                       </h1>
 
                       <h1 className="mt-2">{u}</h1>
-                      <button className="mt-1 w-full flex justify-center gap-3 items-center bg-slate-100p p-2 border border-gray-200 ">
-                        Follow <UserPlus size={18}/>
+                      <button className="mt-1 w-full flex justify-center gap-3 items-center p-2">
+                       <span className="w-full p-2 border border-blue-300 text-blue-700 rounded-full hover:bg-blue-500 hover:text-white cursor-pointer">
+                         Follow
+                       </span>
+
+                         <UserPlus size={18}/>
                       </button>
                   </div> 
                 </>

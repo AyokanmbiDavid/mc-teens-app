@@ -35,8 +35,8 @@ body {
 }
 
 .bg-pic{
-  background-color: rgb(167, 167, 253);
-  background-image: linear-gradient(to right, rgb(132, 132, 247) 1px, transparent 0.1px), linear-gradient(to bottom, rgb(132, 132, 247)  1px, transparent 0.1px);
+  background-color: rgb(210, 210, 255);
+  background-image: linear-gradient(to right, rgb(179, 179, 251) 1px, transparent 0.1px), linear-gradient(to bottom, rgb(175, 175, 254)  1px, transparent 0.1px);
   background-size: 50px 50px;
 }
 
