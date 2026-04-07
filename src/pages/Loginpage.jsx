@@ -51,17 +51,17 @@ const Loginpage = () => {
               <form onSubmit={loginuser}
               className='mt-5'>
                   {/* input group */}
-                  <div className="flex flex-col gap-3">
-                    <label className=''>Email</label>
+                  <div className="flex relative flex-col gap-3">
+                    <label className='absolute top-3 left-3'>Email</label>
                     <input type="email" placeholder='john@gmail.com'
-                    className='p-3 py-5 border-0 rounded-3xl bg-gray-100'
+                    className='p-3 pt-10 py-5 border-0 rounded-t-3xl rounded-b-xl bg-gray-100'
                     onChange={(e) => changeuserrequest("email", e.target.value)} />
                   </div>
 
-                   <div className="flex relative flex-col gap-3 mt-4">
-                    <label className=''>Password</label>
+                   <div className="flex relative flex-col gap-3 mt-1">
+                    <label className='absolute top-3 left-3'>Password</label>
                     <input type={userlogrequest.showpassword ? 'text' : 'password'} placeholder='******'
-                    className='p-3 py-5 border-0 rounded-3xl bg-gray-100'
+                    className='p-3 py-5 pt-10 border-0 rounded-b-3xl rounded-t-xl bg-gray-100'
                     onChange={(e) => changeuserrequest("password", e.target.value)} />
                     <button
                     onClick={() => changeuserrequest("showpassword",userlogrequest.showpassword ? true : false )}
@@ -72,8 +72,11 @@ const Loginpage = () => {
                     </button>
                   </div>
 
-                  <button className=" w-full mt-7 p-3 py-4 bg-green-600  text-white text-xl font-semibold flex items-center justify-center gap-3 rounded-full">
-                    Login <Unlock size={17} />
+                  <button className=" w-full mt-7 p-3 py-4 bg-green-600  text-white text-sm font-semibold flex items-center  relative justify-center gap-3 rounded-full">
+                    Login
+                    <span className="absolute text-green-600  p-3 bg-white rounded-full right-7 top-2 ">
+                      <Unlock  size={17} />
+                      </span> 
                   </button>
               </form>
 

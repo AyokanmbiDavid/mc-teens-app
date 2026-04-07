@@ -16,29 +16,17 @@ const Homepage = () => {
   ]
   return (
     <>
-      <Navbar/>
-      <Sidebar/>
+      <div className="relative h-screen">
+          <Navbar/>
+          <Sidebar/>
+        <div className="pt-18 max-w-3xl relative mx-auto p-2 max-md:w-full h-screen overflow-y-auto">
+          
 
-        <div className="mt-18 max-w-3xl mx-auto p-2 max-md:w-full max-md:mb-15 h-[570px] overflow-y-auto">
           {/* welcome page */}
           <div className="w-full p-3">
-            <h1 className="text-2xl flex text-slate-800 items-center">
+            <h1 className="text-sm flex text-slate-800 items-center">
               Welcome! <PartyPopper className='ml-4 text-green-950' size={21}/>, John.
             </h1>
-            <p className='mt-3 text-sm text-slate-900'>
-              This is the Miracle Center Teens Official website
-            </p>
-            <p className='text-sm'>
-              I see you wish to know more about our services, and we all as a church.
-            </p>
-
-            {/* button to tour guide */}
-            <motion.button
-            animate={{scale:[1,1.2,1]}}
-            transition={{repeat: Infinity, duration: 2, ease: "linear"}}
-            className="flex mt-5 bg-green-200 border gap-3 border-green-500 text-green-700 p-2 text-sm shadow-xl rounded-full cursor-pointer">
-              Take a tour guide <Lamp size={18}/>
-            </motion.button>
           </div>
 
           {/* event latest */}
@@ -85,6 +73,7 @@ const Homepage = () => {
               ))}
             </div>
           </div>
+      </div>
       </div>
     </>
   )

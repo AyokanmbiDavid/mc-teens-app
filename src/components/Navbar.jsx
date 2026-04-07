@@ -7,11 +7,11 @@ const Navbar = () => {
 
   return (
     <>
-      <div className="fixed w-full top-0 left-0 p-3 flex  justify-between ">
+      <div className="absolute w-full z-40 top-0 left-0 p-3 flex  justify-between ">
         {/* with navbar and title later image */}
         <div className="flex gap-2 items-center">
           <div className="p-5 bg-blue-500 rounded-full"></div>
-          <h1 className="text-lg font-semibold ml-3 px-6 py-1 bg-blue-100 rounded-full">
+          <h1 className="text-lg font-semibold ml-3 px-6 py-1 bg-blue-transparent backdrop-blur-sm rounded-full">
             M_C TEENS
             <p className='text-xs font-normal'>RCCG Miracle Center</p>
             </h1>
